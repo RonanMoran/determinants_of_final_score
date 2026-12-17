@@ -17,7 +17,7 @@ library(ggfortify)
 library(wooldridge)
 
 library(readr)
-econ_test <- read_csv("~/R for economists/econ_test.csv")
+econ_test <- wooldridge::econmath
 ```
 
 The intention of this journal entry is to find the determinants of Students' final exam scores within the field of economics. It has been found that the biggest contributors to Students final exam scores are College GPA, high school GPA and ACT composite scores while factors such as gender, attendance and parental education played an insignificant role in contributing to student's final exam scores.

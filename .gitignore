@@ -1,4 +1,14 @@
+# R / RStudio
 .Rproj.user
 .Rhistory
 .RData
 .Ruserdata
+
+# LaTeX and render by-products
+*.aux
+*.log
+*.tex
+
+# Scratch images
+Rplot*.jpeg
+temp_*.png
